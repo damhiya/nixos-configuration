@@ -242,6 +242,7 @@ in
         ))
 
         # Control
+        (bindRaw ''mainMod .. " + Q"'' (exec "loginctl lock-session"))
         (bindRaw ''mainMod .. " + SHIFT + Q"'' "hl.dsp.exit()")
         (bindRaw ''mainMod .. " + SHIFT + C"'' "hl.dsp.window.close()")
 
