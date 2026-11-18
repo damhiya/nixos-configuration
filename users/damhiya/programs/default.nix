@@ -59,6 +59,7 @@
     yt-dlp
 
     # networking
+    tor
     tor-browser
     zulip
     discord
