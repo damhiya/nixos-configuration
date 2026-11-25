@@ -18,6 +18,7 @@
     ../../modules/locale.nix
     ../../modules/fonts.nix
     ../../modules/networking.nix
+    ../../modules/ssh.nix
     ../../modules/tailscale.nix
     ../../modules/zapret.nix
     ../../modules/editor
@@ -107,7 +108,6 @@
   console.keyMap = "us";
 
   programs.dconf.enable = true;
-  services.openssh.enable = true;
   services.printing.enable = true;
   services.fprintd.enable = true;
   services.zfs.autoScrub.enable = true;
