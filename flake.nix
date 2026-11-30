@@ -66,10 +66,11 @@
               });
             })
             (_final: prev: {
-              kime = (import kime-nixpkgs {
-                system = prev.stdenv.hostPlatform.system;
-                config = prev.config;
-              }).kime;
+              kime =
+                (import kime-nixpkgs {
+                  system = prev.stdenv.hostPlatform.system;
+                  config = prev.config;
+                }).kime;
             })
           ];
           config = {
