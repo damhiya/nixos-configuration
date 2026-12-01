@@ -101,8 +101,6 @@
   ];
 
   hardware.opentabletdriver.enable = true;
-  # rtkit is recommended for pipewire. See https://nixos.wiki/wiki/PipeWire
-  security.rtkit.enable = true;
 
   console.keyMap = "us";
 

@@ -7,6 +7,8 @@
     pulse.enable = true;
     wireplumber.enable = true;
   };
+  # rtkit is recommended for pipewire. See https://nixos.wiki/wiki/PipeWire
+  security.rtkit.enable = true;
 
   environment.systemPackages = with pkgs; [
     # See https://www.reddit.com/r/NixOS/comments/wyu3rj/how_to_get_pactl_in_pipewire/
