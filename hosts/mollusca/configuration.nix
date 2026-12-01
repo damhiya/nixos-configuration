@@ -95,7 +95,7 @@
     ];
   };
   environment.systemPackages = with pkgs; [
-    nvtopPackages.full
+    nvtop
     mesa-demos
     vulkan-tools
     glmark2
