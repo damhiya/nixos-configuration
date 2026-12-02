@@ -24,12 +24,10 @@
     # CLI utilities
     ripgrep
     fzf
-    bat
     delta
     duf
     file
     fastfetch
-    btop
     jq
 
     # development
