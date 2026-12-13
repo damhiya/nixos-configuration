@@ -1,22 +1,5 @@
 {
   "nodes": {
-    "aquamarine-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1793899062,
-        "narHash": "sha256-DzvVpyo/+6ZoJHzc4jtxeL+f5ORdeOuLkCRUsTo+/a8=",
-        "owner": "damhiya",
-        "repo": "aquamarine",
-        "rev": "cd7197c8fc854639d6ec4213e647bb44ad21e791",
-        "type": "github"
-      },
-      "original": {
-        "owner": "damhiya",
-        "ref": "fix/restore-stale-crtcs",
-        "repo": "aquamarine",
-        "type": "github"
-      }
-    },
     "happy-hacking-gnu-src": {
       "flake": false,
       "locked": {
@@ -168,7 +151,6 @@
     },
     "root": {
       "inputs": {
-        "aquamarine-src": "aquamarine-src",
         "hhg-overlay": "hhg-overlay",
         "home-manager": "home-manager",
         "iosevka-custom": "iosevka-custom",

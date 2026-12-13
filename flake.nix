@@ -18,10 +18,6 @@
       url = "github:damhiya/nixpkgs/7fd4004d0511991fff3a0524856a9be09e28c5f0";
       flake = false;
     };
-    aquamarine-src = {
-      url = "github:damhiya/aquamarine/fix/restore-stale-crtcs";
-      flake = false;
-    };
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -42,7 +38,6 @@
       self,
       nixpkgs,
       kime-nixpkgs,
-      aquamarine-src,
       home-manager,
       kmonad,
       hhg-overlay,
@@ -62,7 +57,12 @@
             (import ./scripts/overlay.nix)
             (_final: prev: {
               aquamarine = prev.aquamarine.overrideAttrs (_old: {
-                src = aquamarine-src;
+                src = prev.fetchFromGitHub {
+                  owner = "hyprwm";
+                  repo = "aquamarine";
+                  rev = "4caafbdffc1a924806e8760c3060feb862309f5c";
+                  hash = "sha256-F8YbTRJrq78IeUVre7FFkgKZTfSP0T1wMLjFT4mrh7E=";
+                };
               });
             })
             (_final: prev: {
