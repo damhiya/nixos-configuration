@@ -86,7 +86,7 @@
       # vdpau
       pkgs.libvdpau
       # vaapi
-      pkgs.intel-media-driver # "iHD"
+      # pkgs.intel-media-driver     # "iHD"
       # pkgs.vaapiVdpau             # "vdpau"
       # pkgs.nvidia-vaapi-driver    # "nvidia"
     ];
