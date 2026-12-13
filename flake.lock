@@ -78,23 +78,6 @@
         "type": "github"
       }
     },
-    "kime-nixpkgs": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1791734076,
-        "narHash": "sha256-i5qk1kLiit98rRbh1AXmWBNT9QXC/y4l5Wk/u5EdpDQ=",
-        "owner": "damhiya",
-        "repo": "nixpkgs",
-        "rev": "7fd4004d0511991fff3a0524856a9be09e28c5f0",
-        "type": "github"
-      },
-      "original": {
-        "owner": "damhiya",
-        "repo": "nixpkgs",
-        "rev": "7fd4004d0511991fff3a0524856a9be09e28c5f0",
-        "type": "github"
-      }
-    },
     "kmonad": {
       "inputs": {
         "nixpkgs": [
@@ -135,11 +118,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1797612356,
+        "narHash": "sha256-El7trfYWluAft++oTG6XSkUawi6oxK3vdJpnjzHJWKE=",
         "owner": "damhiya",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "c8fd0943201c3ec1841136985b0898252ce37de1",
         "type": "github"
       },
       "original": {
@@ -154,7 +137,6 @@
         "hhg-overlay": "hhg-overlay",
         "home-manager": "home-manager",
         "iosevka-custom": "iosevka-custom",
-        "kime-nixpkgs": "kime-nixpkgs",
         "kmonad": "kmonad",
         "nixpkgs": "nixpkgs_2"
       }

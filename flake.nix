@@ -14,10 +14,6 @@
 
   inputs = {
     nixpkgs.url = "github:damhiya/nixpkgs/nixos-unstable";
-    kime-nixpkgs = {
-      url = "github:damhiya/nixpkgs/7fd4004d0511991fff3a0524856a9be09e28c5f0";
-      flake = false;
-    };
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -37,7 +33,6 @@
     {
       self,
       nixpkgs,
-      kime-nixpkgs,
       home-manager,
       kmonad,
       hhg-overlay,
@@ -64,13 +59,6 @@
                   hash = "sha256-F8YbTRJrq78IeUVre7FFkgKZTfSP0T1wMLjFT4mrh7E=";
                 };
               });
-            })
-            (_final: prev: {
-              kime =
-                (import kime-nixpkgs {
-                  system = prev.stdenv.hostPlatform.system;
-                  config = prev.config;
-                }).kime;
             })
           ];
           config = {
