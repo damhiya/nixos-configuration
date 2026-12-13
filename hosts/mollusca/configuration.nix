@@ -43,7 +43,7 @@
       "nfs"
     ];
     zfs.forceImportRoot = false;
-    kernelPackages = pkgs.linuxPackages;
+    kernelPackages = pkgs.linuxPackages_latest;
     kernelParams = [
       # Prevent hanging while rebooting
       "reboot=acpi"
