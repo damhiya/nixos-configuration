@@ -50,15 +50,15 @@
             hhg-overlay.overlays.default
             iosevka-custom.overlays.default
             (import ./scripts/overlay.nix)
-            (_final: prev: {
-              aquamarine = prev.aquamarine.overrideAttrs (_old: {
+            (final: prev: {
+              aquamarine = prev.aquamarine.overrideAttrs {
                 src = prev.fetchFromGitHub {
                   owner = "hyprwm";
                   repo = "aquamarine";
                   rev = "4caafbdffc1a924806e8760c3060feb862309f5c";
                   hash = "sha256-F8YbTRJrq78IeUVre7FFkgKZTfSP0T1wMLjFT4mrh7E=";
                 };
-              });
+              };
             })
           ];
           config = {
