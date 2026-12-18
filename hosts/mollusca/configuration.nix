@@ -11,6 +11,7 @@
     ../../modules/defaultPackages.nix
     ../../modules/sysutils.nix
     ../../modules/power.nix
+    ../../modules/pam.nix
     # I have a problem with audio on my machine which uses Realtek ALC3306 codec.
     # AlsaMixer reports that the chip is 'Realtek ALC287' which is not true.
     ../../modules/pipewire.nix
@@ -104,7 +105,6 @@
 
   programs.dconf.enable = true;
   services.printing.enable = true;
-  services.fprintd.enable = true;
   services.zfs.autoScrub.enable = true;
 
   virtualisation.docker.enable = true;
