@@ -1,4 +1,3 @@
-{ ... }:
 {
   services.polybar = {
     enable = true;

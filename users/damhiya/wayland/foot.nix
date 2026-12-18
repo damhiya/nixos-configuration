@@ -1,4 +1,3 @@
-{ ... }:
 {
   programs.foot = {
     enable = true;

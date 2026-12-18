@@ -1,4 +1,3 @@
-{ ... }:
 {
   home.shellAliases = {
     grep = "grep --color";

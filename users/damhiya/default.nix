@@ -1,4 +1,3 @@
-{ pkgs, config, ... }@args:
 {
   users.users.damhiya = {
     isNormalUser = true;
