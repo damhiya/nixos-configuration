@@ -59,6 +59,24 @@
                   hash = "sha256-F8YbTRJrq78IeUVre7FFkgKZTfSP0T1wMLjFT4mrh7E=";
                 };
               };
+
+              kime = prev.kime.overrideAttrs (
+                finalAttrs: _: {
+                  version = "3.2.0";
+                  src = prev.fetchFromGitHub {
+                    owner = "Riey";
+                    repo = "kime";
+                    rev = "6d32b1d1374ab633653db561e20b3f1d25c1c339";
+                    hash = "sha256-hGQtUAAxWv0qhfd5hA98Bqz6JINITqgLXngN14N62Qs=";
+                  };
+                  cargoDeps = prev.rustPlatform.fetchCargoVendor {
+                    inherit (finalAttrs) pname version src;
+                    hash = "sha256-XbFKh+EwvuQvfNxpKtXVWuzpCKJJy+vKAgZRYjSVMvU=";
+                  };
+                  # This revision already includes the Qt5 fix from Riey/kime#785.
+                  patches = [ ];
+                }
+              );
             })
           ];
           config = {
