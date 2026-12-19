@@ -5,7 +5,6 @@
     ./ghc.nix
     ./direnv.nix
     ./readline.nix
-    ./alacritty.nix
     ./emacs
     ./kime
   ];
