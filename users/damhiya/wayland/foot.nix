@@ -1,14 +1,15 @@
+{ pkgs, ... }:
 {
   programs.foot = {
     enable = true;
     settings = {
       main = {
-        shell = "fish";
+        shell = "${pkgs.fish}/bin/fish";
         font = "Iosevka Fixed:size=11";
       };
       colors-dark = {
         alpha = "0.6";
-        blur="yes";
+        blur = "yes";
         foreground = "ffffff";
         background = "000000";
 
