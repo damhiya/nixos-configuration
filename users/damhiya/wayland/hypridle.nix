@@ -19,13 +19,13 @@ in
 
       listener = [
         {
-          timeout = 300;
-          on-timeout = "${loginctl} lock-session";
-        }
-        {
           timeout = 600;
           on-timeout = "${hyprctl} dispatch 'hl.dsp.dpms({ action = \"disable\" })'";
           on-resume = "${hyprctl} dispatch 'hl.dsp.dpms({ action = \"enable\" })'";
+        }
+        {
+          timeout = 1200;
+          on-timeout = "${loginctl} lock-session";
         }
       ];
     };
